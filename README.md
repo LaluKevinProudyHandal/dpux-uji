@@ -8,14 +8,12 @@ yang disimpan atau dikirim.
 
 1. Klik **dynamic-privacy-ux.zip** di atas → **Download** (ikon unduh di kanan).
 2. Ekstrak zip ke Desktop → muncul folder `dynamic-privacy-ux`.
-3. Di Chrome buat profil baru: ikon profil kanan atas → **Tambah** → **Lanjutkan tanpa akun** → nama **Uji**.
-4. Di profil Uji buka `chrome://extensions` → nyalakan **Developer mode** → **Load unpacked** → pilih folder `dynamic-privacy-ux`.
-5. Di halaman sambutan yang terbuka, klik **Izinkan kamera**.
+3. Buka `chrome://extensions` → nyalakan **Developer mode** → **Load unpacked** → pilih folder `dynamic-privacy-ux`.
+4. Di halaman sambutan yang terbuka, klik **Izinkan kamera**.
 
 ## Setelah selesai
 
 1. `chrome://extensions` → **Remove** Dynamic Privacy UX.
-2. Hapus profil **Uji** (ikon profil → ⚙ Kelola profil).
-3. Hapus folder `dynamic-privacy-ux` dari Desktop.
+2. Hapus folder `dynamic-privacy-ux` dan file zip dari Desktop/Downloads.
 
 Purwarupa penelitian, bukan produk. Kontak: peneliti yang mengajak Anda.
